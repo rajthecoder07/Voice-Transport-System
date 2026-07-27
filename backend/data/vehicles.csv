@@ -1,0 +1,112 @@
+vehicle_id,owner_id,vehicle_type,route_id,capacity,fare_per_km,base_fare,registration_number,name
+V001,O001,Bus,R001,45,2.5,100,DL-01-AB-0001,Delhi Express Bus
+V002,O001,Bus,R002,45,2.5,100,DL-01-AB-0002,Dehradun Express Bus
+V003,O002,Bus,R003,45,2.0,80,DL-01-AB-0003,Agra Direct Bus
+V004,O002,Bus,R004,45,2.0,80,AG-01-AB-0001,Agra Return Bus
+V005,O003,Train,R001,200,1.5,150,TRRAIN-0001,Delhi-Dehradun Express
+V006,O003,Train,R002,200,1.5,150,TRAIN-0002,Dehradun-Delhi Express
+V007,O004,Train,R003,200,1.2,100,TRAIN-0003,Delhi-Agra Express
+V008,O004,Train,R004,200,1.2,100,TRAIN-0004,Agra-Delhi Express
+V009,O005,Taxi,R001,4,8.0,50,DL-01-TX-0001,Delhi Taxi Service
+V010,O005,Taxi,R002,4,8.0,50,DL-01-TX-0002,Dehradun Taxi Service
+V011,O006,Car,R001,5,5.5,75,DL-01-CR-0001,Delhi Cab Service
+V012,O006,Car,R002,5,5.5,75,DL-01-CR-0002,Dehradun Cab Service
+V013,O007,Bus,R005,45,2.5,100,DL-01-AB-0005,Delhi-Jaipur Bus
+V014,O007,Bus,R006,45,2.5,100,JP-01-AB-0001,Jaipur-Delhi Bus
+V015,O008,Train,R005,200,1.5,150,TRAIN-0005,Delhi-Jaipur Express
+V016,O008,Train,R006,200,1.5,150,TRAIN-0006,Jaipur-Delhi Express
+V017,O009,Taxi,R005,4,8.0,50,DL-01-TX-0003,Delhi-Jaipur Taxi
+V018,O009,Taxi,R006,4,8.0,50,JP-01-TX-0001,Jaipur-Delhi Taxi
+V019,O010,Car,R005,5,5.5,75,DL-01-CR-0003,Delhi-Jaipur Car
+V020,O010,Car,R006,5,5.5,75,JP-01-CR-0001,Jaipur-Delhi Car
+V021,O011,Bus,R007,45,2.5,100,DL-01-AB-0007,Delhi-Chandigarh Bus
+V022,O011,Bus,R008,45,2.5,100,CH-01-AB-0001,Chandigarh-Delhi Bus
+V023,O012,Train,R007,200,1.5,150,TRAIN-0007,Delhi-Chandigarh Express
+V024,O012,Train,R008,200,1.5,150,TRAIN-0008,Chandigarh-Delhi Express
+V025,O013,Taxi,R009,4,7.5,30,DH-01-TX-0001,Dehradun-Rishikesh Taxi
+V026,O013,Taxi,R010,4,7.5,30,RK-01-TX-0001,Rishikesh-Dehradun Taxi
+V027,O014,Car,R009,5,5.0,40,DH-01-CR-0001,Dehradun-Rishikesh Car
+V028,O014,Car,R010,5,5.0,40,RK-01-CR-0001,Rishikesh-Dehradun Car
+V029,O015,Bus,R011,45,2.5,120,DL-01-AB-0011,Delhi-Lucknow Bus
+V030,O015,Bus,R012,45,2.5,120,LK-01-AB-0001,Lucknow-Delhi Bus
+V031,O016,Train,R011,200,1.5,200,TRAIN-0009,Delhi-Lucknow Express
+V032,O016,Train,R012,200,1.5,200,TRAIN-0010,Lucknow-Delhi Express
+V033,O017,Bus,R013,45,2.3,100,JP-01-AB-0003,Jaipur-Agra Bus
+V034,O017,Bus,R014,45,2.3,100,AG-01-AB-0003,Agra-Jaipur Bus
+V035,O018,Train,R013,200,1.4,120,TRAIN-0011,Jaipur-Agra Express
+V036,O018,Train,R014,200,1.4,120,TRAIN-0012,Agra-Jaipur Express
+V037,O019,Bus,R017,50,2.2,100,MH-01-AB-0001,Mumbai-Pune Bus
+V038,O019,Bus,R018,50,2.2,100,MH-01-AB-0002,Pune-Mumbai Bus
+V039,O020,Train,R017,200,1.3,150,TRAIN-0013,Mumbai-Pune Express
+V040,O020,Train,R018,200,1.3,150,TRAIN-0014,Pune-Mumbai Express
+V041,O021,Bus,R019,50,2.5,150,BK-01-AB-0001,Bangalore-Chennai Bus
+V042,O021,Bus,R020,50,2.5,150,CH-01-AB-0002,Chennai-Bangalore Bus
+V043,O022,Train,R019,250,1.6,200,TRAIN-0015,Bangalore-Chennai Express
+V044,O022,Train,R020,250,1.6,200,TRAIN-0016,Chennai-Bangalore Express
+V045,O023,Bus,R021,50,2.3,180,HD-01-AB-0001,Hyderabad-Bangalore Bus
+V046,O023,Bus,R022,50,2.3,180,BK-01-AB-0003,Bangalore-Hyderabad Bus
+V047,O024,Train,R021,200,1.5,220,TRAIN-0017,Hyderabad-Bangalore Express
+V048,O024,Train,R022,200,1.5,220,TRAIN-0018,Bangalore-Hyderabad Express
+V049,O025,Bus,R023,50,2.8,200,KL-01-AB-0001,Kolkata-Patna Bus
+V050,O025,Bus,R024,50,2.8,200,PT-01-AB-0001,Patna-Kolkata Bus
+V051,O026,Train,R023,250,1.7,250,TRAIN-0019,Kolkata-Patna Express
+V052,O026,Train,R024,250,1.7,250,TRAIN-0020,Patna-Kolkata Express
+V053,O027,Bus,R025,40,3.0,150,DL-01-AB-0025,Delhi-Shimla Bus
+V054,O027,Bus,R026,40,3.0,150,SM-01-AB-0001,Shimla-Delhi Bus
+V055,O028,Car,R025,5,6.0,100,DL-01-CR-0005,Delhi-Shimla Car
+V056,O028,Car,R026,5,6.0,100,SM-01-CR-0001,Shimla-Delhi Car
+V057,O029,Bus,R027,50,2.0,90,BK-01-AB-0005,Bangalore-Mysore Bus
+V058,O029,Bus,R028,50,2.0,90,MY-01-AB-0001,Mysore-Bangalore Bus
+V059,O030,Train,R027,200,1.2,120,TRAIN-0021,Bangalore-Mysore Express
+V060,O030,Train,R028,200,1.2,120,TRAIN-0022,Mysore-Bangalore Express
+V061,O031,Taxi,R041,4,7.0,40,DL-01-TX-0005,Delhi-Noida Taxi
+V062,O031,Taxi,R042,4,7.0,40,ND-01-TX-0001,Noida-Delhi Taxi
+V063,O032,Car,R041,5,4.5,50,DL-01-CR-0007,Delhi-Noida Car
+V064,O032,Car,R042,5,4.5,50,ND-01-CR-0001,Noida-Delhi Car
+V065,O033,Taxi,R043,4,7.5,50,DL-01-TX-0007,Delhi-Gurgaon Taxi
+V066,O033,Taxi,R044,4,7.5,50,GG-01-TX-0001,Gurgaon-Delhi Taxi
+V067,O034,Car,R043,5,5.0,60,DL-01-CR-0009,Delhi-Gurgaon Car
+V068,O034,Car,R044,5,5.0,60,GG-01-CR-0001,Gurgaon-Delhi Car
+V069,O035,Bus,R031,45,2.3,110,ID-01-AB-0001,Indore-Bhopal Bus
+V070,O035,Bus,R032,45,2.3,110,BP-01-AB-0001,Bhopal-Indore Bus
+V071,O036,Train,R031,180,1.4,140,TRAIN-0023,Indore-Bhopal Express
+V072,O036,Train,R032,180,1.4,140,TRAIN-0024,Bhopal-Indore Express
+V073,O037,Bus,R045,50,2.0,100,BK-01-AB-0007,Bangalore-Coimbatore Bus
+V074,O037,Bus,R046,50,2.0,100,CB-01-AB-0001,Coimbatore-Bangalore Bus
+V075,O038,Train,R045,200,1.3,150,TRAIN-0025,Bangalore-Coimbatore Express
+V076,O038,Train,R046,200,1.3,150,TRAIN-0026,Coimbatore-Bangalore Express
+V077,O039,Bus,R047,40,2.5,80,CH-01-AB-0003,Chennai-Pondicherry Bus
+V078,O039,Bus,R048,40,2.5,80,PY-01-AB-0001,Pondicherry-Chennai Bus
+V079,O040,Taxi,R047,4,7.0,50,CH-01-TX-0001,Chennai-Pondicherry Taxi
+V080,O040,Taxi,R048,4,7.0,50,PY-01-TX-0001,Pondicherry-Chennai Taxi
+V081,O041,Bus,R049,50,2.2,110,KC-01-AB-0001,Kochi-Trivandrum Bus
+V082,O041,Bus,R050,50,2.2,110,TV-01-AB-0001,Trivandrum-Kochi Bus
+V083,O042,Train,R049,200,1.4,160,TRAIN-0027,Kochi-Trivandrum Express
+V084,O042,Train,R050,200,1.4,160,TRAIN-0028,Trivandrum-Kochi Express
+V085,O043,Taxi,R051,4,8.0,40,DL-01-TX-0009,Delhi-Mathura Taxi
+V086,O043,Taxi,R052,4,8.0,40,MT-01-TX-0001,Mathura-Delhi Taxi
+V087,O044,Car,R051,5,5.5,50,DL-01-CR-0011,Delhi-Mathura Car
+V088,O044,Car,R052,5,5.5,50,MT-01-CR-0001,Mathura-Delhi Car
+V089,O045,Bus,R053,45,2.8,150,JP-01-AB-0005,Jaipur-Udaipur Bus
+V090,O045,Bus,R054,45,2.8,150,UD-01-AB-0001,Udaipur-Jaipur Bus
+V091,O046,Car,R053,5,6.0,120,JP-01-CR-0003,Jaipur-Udaipur Car
+V092,O046,Car,R054,5,6.0,120,UD-01-CR-0001,Udaipur-Jaipur Car
+V093,O047,Train,R055,150,1.8,180,TRAIN-0029,Srinagar-Jammu Express
+V094,O047,Train,R056,150,1.8,180,TRAIN-0030,Jammu-Srinagar Express
+V095,O048,Car,R055,5,7.0,100,SR-01-CR-0001,Srinagar-Jammu Car
+V096,O048,Car,R056,5,7.0,100,JM-01-CR-0001,Jammu-Srinagar Car
+V097,O049,Bus,R057,40,2.5,120,AM-01-AB-0001,Amritsar-Chandigarh Bus
+V098,O049,Bus,R058,40,2.5,120,CH-01-AB-0005,Chandigarh-Amritsar Bus
+V099,O050,Train,R057,180,1.5,140,TRAIN-0031,Amritsar-Chandigarh Express
+V100,O050,Train,R058,180,1.5,140,TRAIN-0032,Chandigarh-Amritsar Express
+V101,O013,Taxi,R011,4,7.5,30,DH-11-TX-0101,Dehradun-Rishikesh Taxi 1
+V102,O014,Car,R012,5,5.0,40,RK-12-CR-0102,Rishikesh-Dehradun Car 1
+V103,O013,Taxi,R013,4,7.5,30,DH-13-TX-0103,Dehradun-Haridwar Taxi 1
+V104,O014,Car,R014,5,5.0,40,HW-14-CR-0104,Haridwar-Dehradun Car 1
+V105,O001,Bus,R015,45,2.5,120,DL-15-AB-0105,Dehradun-Delhi Bus
+V106,O003,Train,R016,200,1.5,150,TRAIN-016-0106,Delhi-Dehradun Express (Additional)
+V107,O014,Car,R017,5,6.0,100,MS-17-CR-0107,Dehradun-Mussoorie Car
+V108,O014,Car,R018,5,6.0,100,MS-18-CR-0108,Mussoorie-Dehradun Car
+V109,O011,Bus,R019,45,2.3,130,CH-19-AB-0109,Dehradun-Chandigarh Bus
+V110,O011,Bus,R020,45,2.3,130,CH-20-AB-0110,Chandigarh-Dehradun Bus
+V112,O51,Bus,R001,23,23,23,123456,bus

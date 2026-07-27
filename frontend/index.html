@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Transport Enquiry System - Smart Booking with raj</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="auth-section" class="auth-section">
+            <div class="auth-box">
+                <img src="logo.png" alt="Voice Transport Logo" class="brand-logo">
+                <h1>Voice Transport System</h1>
+                <p class="tagline">Find buses, trains, taxis, and cars with your voice</p>
+                
+                <div class="user-type-selector">
+                    <button class="type-btn active" onclick="switchAuthMode('user')">User Login</button>
+                    <button class="type-btn" onclick="switchAuthMode('owner')">Owner Login</button>
+                </div>
+
+                <div id="user-auth" class="auth-mode">
+                    <h3>User Account</h3>
+                    <div class="form-group">
+                        <input type="text" id="username" placeholder="Username" class="input-field">
+                        <input type="password" id="password" placeholder="Password" class="input-field">
+                        <input type="email" id="email" placeholder="Email (optional)" class="input-field">
+                        <input type="tel" id="phone" placeholder="Phone (optional)" class="input-field">
+                    </div>
+                    <div class="button-group">
+                        <button onclick="loginUser()" class="btn btn-primary">Login</button>
+                        <button onclick="registerUser()" class="btn btn-secondary">Register</button>
+                    </div>
+                </div>
+
+                <div id="owner-auth" class="auth-mode" style="display:none;">
+                    <h3>Owner Account</h3>
+                    <div class="form-group">
+                        <input type="text" id="owner-username" placeholder="Owner Username" class="input-field">
+                        <input type="password" id="owner-password" placeholder="Password" class="input-field">
+                        <input type="email" id="owner-email" placeholder="Email (optional)" class="input-field">
+                        <input type="tel" id="owner-phone" placeholder="Phone (optional)" class="input-field">
+                        <input type="text" id="owner-company" placeholder="Company Name (optional)" class="input-field">
+                    </div>
+                    <div class="button-group">
+                        <button onclick="loginOwner()" class="btn btn-primary">Login</button>
+                        <button onclick="registerOwner()" class="btn btn-secondary">Register as Owner</button>
+                    </div>
+                </div>
+                
+                <p id="auth-message" class="message"></p>
+            </div>
+        </div>
+        
+        <div id="app-section" class="app-section" style="display:none;">
+            <div class="header">
+                <div class="header-left">
+                    <img src="logo.png" alt="Logo" class="header-logo">
+                    <div>
+                        <h1> Smart Transport Booking with raj</h1>
+                        <p id="welcome-msg" class="welcome"></p>
+                    </div>
+                </div>
+                <button onclick="logout()" class="btn btn-logout">Logout</button>
+            </div>
+            
+            <div class="main-content">
+                <div class="search-section">
+                    <h2>Search Vehicles</h2>
+                    <div class="search-form">
+                        <div class="form-row">
+                            <input type="text" id="source" placeholder="From (e.g., Delhi)" class="input-field">
+                            <input type="text" id="destination" placeholder="To (e.g., Dehradun)" class="input-field">
+                        </div>
+                        <div class="form-row">
+                            <button onclick="searchByVoice()" class="btn btn-voice">Voice Search</button>
+                            <button onclick="searchVehicles()" class="btn btn-primary">Search</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recommendations-section">
+                    <h3>AI Recommendations</h3>
+                    <div class="button-group">
+                        <button onclick="getOptimalRoute()" class="btn btn-small">Shortest Route</button>
+                        <button onclick="calculateArrival()" class="btn btn-small">Calculate Arrival Time</button>
+                    </div>
+                    <div id="recommendations-display" class="recommendations-display"></div>
+                </div>
+                
+                <div class="results-section">
+                    <h2>Available Vehicles</h2>
+                    <div id="results-display" class="results-display">
+                        <p>Enter source and destination to see available vehicles</p>
+                    </div>
+                </div>
+                
+                <div class="bookings-section">
+                    <h2>My Bookings</h2>
+                    <button onclick="loadBookings()" class="btn btn-small">Refresh Bookings</button>
+                    <div id="bookings-display" class="bookings-display">
+                        <p>No bookings yet</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="owner-section" class="owner-section" style="display:none;">
+            <div class="header">
+                <div class="header-left">
+                    <img src="logo.png" alt="Logo" class="header-logo">
+                    <div>
+                        <h1>Owner Dashboard</h1>
+                        <p id="owner-welcome" class="welcome"></p>
+                    </div>
+                </div>
+                <button onclick="logout()" class="btn btn-logout">Logout</button>
+            </div>
+            
+            <div class="owner-content">
+                <h2>My Vehicles</h2>
+                <div id="owner-vehicles-display" class="owner-vehicles-display">
+                    <p>Loading vehicles...</p>
+                </div>
+
+                <hr />
+                <h3>Add New Vehicle</h3>
+                <div class="form-group owner-add-vehicle">
+                    <select id="add-vehicle-type" class="input-field">
+                        <option value="Bus">Bus</option>
+                        <option value="Train">Train</option>
+                        <option value="Taxi">Taxi</option>
+                        <option value="Car">Car</option>
+                    </select>
+                    <input type="text" id="add-route-id" placeholder="Route ID (e.g., R001)" class="input-field">
+                    <input type="number" id="add-capacity" placeholder="Capacity" class="input-field">
+                    <input type="number" id="add-fare" placeholder="Fare per km" class="input-field">
+                    <input type="number" id="add-base-fare" placeholder="Base fare" class="input-field">
+                    <input type="text" id="add-registration" placeholder="Registration number" class="input-field">
+                    <input type="text" id="add-name" placeholder="Display name (optional)" class="input-field">
+                    <div class="button-group">
+                        <button onclick="addVehicle()" class="btn btn-primary">Add Vehicle</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="admin-section" class="admin-section" style="display:none;">
+            <div class="header">
+                <div class="header-left">
+                    <img src="logo.png" alt="Logo" class="header-logo">
+                    <div>
+                        <h1>System Administrator Dashboard</h1>
+                        <p id="admin-welcome" class="welcome"></p>
+                    </div>
+                </div>
+                <button onclick="logout()" class="btn btn-logout">Logout</button>
+            </div>
+            
+            <div class="main-content">
+                <div class="admin-dashboard-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="bookings-section">
+                        <h2>All System Bookings</h2>
+                        <button onclick="loadAllBookings()" class="btn btn-small">Refresh Bookings</button>
+                        <div id="admin-bookings-display" class="bookings-display" style="max-height: 500px; overflow-y: auto;">
+                            <p>Loading bookings...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="admin-add-route-section">
+                        <h2>Add New Route</h2>
+                        <div class="form-group">
+                            <input type="text" id="admin-route-source" placeholder="Source City" class="input-field">
+                            <input type="text" id="admin-route-dest" placeholder="Destination City" class="input-field">
+                            <input type="number" id="admin-route-dist" placeholder="Distance (km)" class="input-field">
+                            <button onclick="addNewRoute()" class="btn btn-primary" style="margin-top: 10px;">Add Route</button>
+                        </div>
+                        
+                        <h2 style="margin-top: 30px;">All Users Overview</h2>
+                        <button onclick="loadAllUsers()" class="btn btn-small">Refresh Users</button>
+                        <div id="admin-users-display" class="bookings-display" style="max-height: 250px; overflow-y: auto;">
+                            <p>Loading users...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

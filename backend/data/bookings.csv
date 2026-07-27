@@ -1,0 +1,14 @@
+booking_id,user,vehicle_id,route_id,booking_date,status
+BK1,Nikhil,V105,R015,2025-11-16 16:30:36,confirmed
+BK2,Nikhil,V105,R015,2025-11-16 21:10:52,confirmed
+BK3,saniya,V105,R015,2025-11-17 14:51:55,confirmed
+BK4,nikhelj310,V003,R003,2026-05-04 21:48:05,cancelled
+BK5,nikhelj310,V112,R001,2026-05-05 00:34:36,confirmed
+BK6,nikhelj310,V001,R001,2026-05-05 00:34:52,confirmed
+BK7,nikhelj310,V112,R001,2026-05-05 00:35:03,confirmed
+BK8,nikhelj310,V001,R001,2026-05-05 08:44:08,confirmed
+BK9,nikhelj310,V105,R015,2026-05-07 10:08:00,confirmed
+BK10,nikhelj310,V112,R001,2026-05-07 10:58:55,confirmed
+BK11,nikhelj310,V005,R001,2026-05-09 10:46:06,cancelled
+BK12,nikhelj310,V007,R003,2026-05-09 12:21:07,confirmed
+BK13,nikhelj3100,V001,R001,2026-07-27 23:12:14,confirmed

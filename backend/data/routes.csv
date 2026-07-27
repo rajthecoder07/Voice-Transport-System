@@ -1,0 +1,23 @@
+route_id,source,destination,distance_km,bus_available,train_available,taxi_available,car_available,estimated_duration_hours,morning_bus_time,evening_bus_time,morning_train_time,evening_train_time,morning_taxi_time,evening_taxi_time,morning_car_time,evening_car_time
+R001,Delhi,Dehradun,250,Yes,Yes,Yes,Yes,4,08:00,18:00,07:00,17:00,Anytime,Anytime,Anytime,Anytime
+R002,Mumbai,Pune,150,Yes,Yes,Yes,Yes,3,09:00,19:00,08:00,18:00,Anytime,Anytime,Anytime,Anytime
+R003,Delhi,Mumbai,1400,Yes,Yes,No,No,16,06:00,20:00,05:00,19:00,N/A,N/A,N/A,N/A
+R004,Bangalore,Chennai,350,Yes,Yes,Yes,Yes,6,07:00,17:00,06:00,16:00,Anytime,Anytime,Anytime,Anytime
+R005,Kolkata,Delhi,1500,Yes,Yes,No,No,24,04:00,18:00,03:00,17:00,N/A,N/A,N/A,N/A
+R006,Chennai,Hyderabad,630,Yes,Yes,Yes,Yes,10,05:00,15:00,04:00,14:00,Anytime,Anytime,Anytime,Anytime
+R007,Pune,Bangalore,840,Yes,Yes,Yes,Yes,14,06:00,16:00,05:00,15:00,Anytime,Anytime,Anytime,Anytime
+R008,Ahmedabad,Jaipur,650,Yes,No,Yes,Yes,12,07:00,17:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R009,Delhi,Jaipur,280,Yes,Yes,Yes,Yes,5,08:00,18:00,07:00,17:00,Anytime,Anytime,Anytime,Anytime
+R010,Mumbai,Goa,580,Yes,No,Yes,Yes,10,09:00,19:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R011,Dehradun,Rishikesh,55,Yes,No,Yes,Yes,1,06:00,20:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R012,Rishikesh,Dehradun,55,Yes,No,Yes,Yes,1,06:30,19:30,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R013,Dehradun,Haridwar,55,Yes,No,Yes,Yes,1,07:00,21:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R014,Haridwar,Dehradun,55,Yes,No,Yes,Yes,1,06:00,20:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R015,Dehradun,Delhi,250,Yes,Yes,Yes,Yes,4,08:00,18:00,07:00,17:00,Anytime,Anytime,Anytime,Anytime
+R016,Delhi,Dehradun,250,Yes,Yes,Yes,Yes,4,08:00,18:00,07:00,17:00,Anytime,Anytime,Anytime,Anytime
+R017,Dehradun,Mussoorie,35,Yes,No,Yes,Yes,1,08:00,16:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R018,Mussoorie,Dehradun,35,Yes,No,Yes,Yes,1,09:00,17:00,N/A,N/A,Anytime,Anytime,Anytime,Anytime
+R019,Dehradun,Chandigarh,250,Yes,Yes,Yes,Yes,5,06:00,19:00,05:00,18:00,Anytime,Anytime,Anytime,Anytime
+R020,Chandigarh,Dehradun,250,Yes,Yes,Yes,Yes,5,06:00,19:00,05:00,18:00,Anytime,Anytime,Anytime,Anytime
+# Additional routes can be added by appending rows with the same header formatR023,Dehradun,delhi,66,no,no,no,no
+R023,rajpur ,graphic  era ,25,no,no,no,no

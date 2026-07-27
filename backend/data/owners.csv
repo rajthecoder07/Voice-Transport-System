@@ -1,0 +1,54 @@
+owner_id,username,password,email,phone,company_name,vehicle_count,registration_date
+O001,owner1,pass123,owner1@transport.com,9876543210,Delhi Express Transport,2,2024-01-15
+O002,owner2,pass456,owner2@transport.com,9876543211,Agra Roads Services,2,2024-01-16
+O003,owner3,pass789,owner3@transport.com,9876543212,Rail Express Trains,2,2024-01-17
+O004,owner4,owner123,owner4@transport.com,9876543213,Train Services India,2,2024-01-18
+O005,owner5,owner456,owner5@transport.com,9876543214,Delhi Taxi Hub,2,2024-01-19
+O006,owner6,owner789,owner6@transport.com,9876543215,Premium Car Services,2,2024-01-20
+O007,owner7,owner111,owner7@transport.com,9876543216,Jaipur Bus Line,2,2024-01-21
+O008,owner8,owner222,owner8@transport.com,9876543217,Express Rail Services,2,2024-01-22
+O009,owner9,owner333,owner9@transport.com,9876543218,Jaipur Taxi Services,2,2024-01-23
+O010,owner10,owner444,owner10@transport.com,9876543219,Premium Cab Services,2,2024-01-24
+O011,owner11,owner555,owner11@transport.com,9876543220,Chandigarh Bus Services,2,2024-01-25
+O012,owner12,owner666,owner12@transport.com,9876543221,North Rail Express,2,2024-01-26
+O013,owner13,owner777,owner13@transport.com,9876543222,Dehradun Taxi Hub,2,2024-01-27
+O014,owner14,owner888,owner14@transport.com,9876543223,Rishikesh Car Services,2,2024-01-28
+O015,owner15,owner999,owner15@transport.com,9876543224,Lucknow Bus Services,2,2024-01-29
+O016,owner16,owner1000,owner16@transport.com,9876543225,Central Rail Express,2,2024-02-01
+O017,owner17,owner1001,owner17@transport.com,9876543226,Agra Jaipur Bus Line,2,2024-02-02
+O018,owner18,owner1002,owner18@transport.com,9876543227,Express Rail Trains,2,2024-02-03
+O019,owner19,owner1003,owner19@transport.com,9876543228,Mumbai Bus Services,2,2024-02-04
+O020,owner20,owner1004,owner20@transport.com,9876543229,Western Rail Express,2,2024-02-05
+O021,owner21,owner1005,owner21@transport.com,9876543230,Bangalore Bus Line,2,2024-02-06
+O022,owner22,owner1006,owner22@transport.com,9876543231,South Rail Express,2,2024-02-07
+O023,owner23,owner1007,owner23@transport.com,9876543232,Hyderabad Bus Services,2,2024-02-08
+O024,owner24,owner1008,owner24@transport.com,9876543233,Express Rail South,2,2024-02-09
+O025,owner25,owner1009,owner25@transport.com,9876543234,Kolkata Bus Services,2,2024-02-10
+O026,owner26,owner1010,owner26@transport.com,9876543235,East Rail Express,2,2024-02-11
+O027,owner27,owner1011,owner27@transport.com,9876543236,Shimla Bus Services,2,2024-02-12
+O028,owner28,owner1012,owner28@transport.com,9876543237,Mountain Car Services,2,2024-02-13
+O029,owner29,owner1013,owner29@transport.com,9876543238,Mysore Bus Line,2,2024-02-14
+O030,owner30,owner1014,owner30@transport.com,9876543239,South Rail Express,2,2024-02-15
+O031,owner31,owner1015,owner31@transport.com,9876543240,Noida Taxi Hub,2,2024-02-16
+O032,owner32,owner1016,owner32@transport.com,9876543241,Noida Car Services,2,2024-02-17
+O033,owner33,owner1017,owner33@transport.com,9876543242,Gurgaon Taxi Hub,2,2024-02-18
+O034,owner34,owner1018,owner34@transport.com,9876543243,Gurgaon Car Services,2,2024-02-19
+O035,owner35,owner1019,owner35@transport.com,9876543244,Indore Bus Services,2,2024-02-20
+O036,owner36,owner1020,owner36@transport.com,9876543245,Central Rail Express,2,2024-02-21
+O037,owner37,owner1021,owner37@transport.com,9876543246,Coimbatore Bus Line,2,2024-02-22
+O038,owner38,owner1022,owner38@transport.com,9876543247,South Rail Express,2,2024-02-23
+O039,owner39,owner1023,owner39@transport.com,9876543248,Chennai Bus Services,2,2024-02-24
+O040,owner40,owner1024,owner40@transport.com,9876543249,Chennai Taxi Hub,2,2024-02-25
+O041,owner41,owner1025,owner41@transport.com,9876543250,Kochi Bus Services,2,2024-02-26
+O042,owner42,owner1026,owner42@transport.com,9876543251,Kerala Rail Express,2,2024-02-27
+O043,owner43,owner1027,owner43@transport.com,9876543252,Mathura Taxi Hub,2,2024-02-28
+O044,owner44,owner1028,owner44@transport.com,9876543253,Mathura Car Services,2,2024-03-01
+O045,owner45,owner1029,owner45@transport.com,9876543254,Udaipur Bus Services,2,2024-03-02
+O046,owner46,owner1030,owner46@transport.com,9876543255,Udaipur Car Services,2,2024-03-03
+O047,owner47,owner1031,owner47@transport.com,9876543256,Kashmir Rail Express,2,2024-03-04
+O048,owner48,owner1032,owner48@transport.com,9876543257,Jammu Car Services,2,2024-03-05
+O049,owner49,owner1033,owner49@transport.com,9876543258,Amritsar Bus Services,2,2024-03-06
+O050,owner50,owner1034,owner50@transport.com,9876543259,Punjab Rail Express,2,2024-03-07
+O51,raj,1234,,,,1,
+O52,raj121,1234567890,,,
+O53,raj4645,123456,,,
